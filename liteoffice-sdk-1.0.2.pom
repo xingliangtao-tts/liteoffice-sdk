@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.github.xingliangtao-tts</groupId>
   <artifactId>liteoffice-sdk</artifactId>
-  <version>1.0.1</version>
+  <version>1.0.2</version>
   <packaging>aar</packaging>
   <name>LiteOffice SDK</name>
   <description>Lightweight Android SDK to view and edit docx / xlsx / pptx / pdf / txt documents.</description>
